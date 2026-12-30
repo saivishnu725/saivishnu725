@@ -12,4 +12,4 @@ you'll find projects here ranging from low-level network tools to web apps. repo
 
 ---
 
-[website](https://svnu.in) · [blog](https://svnu.in/blogs/) · [cv](https://svnu.in/cv/resume.pdf) · [linkedin](https://linkedin.com/in/saivishnu725) · [email](mailto:saivishnu725@gmail.com)
+[website](https://svnu.in) · [blog](https://svnu.in/blogs/) · [cv](https://svnu.in/cv/) · [linkedin](https://linkedin.com/in/saivishnu725) · [email](mailto:saivishnu725@gmail.com)
