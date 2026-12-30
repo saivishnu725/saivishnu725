@@ -6,7 +6,7 @@ you'll find projects here ranging from low-level network tools to web apps. repo
 
 ---
 
-**languages:** C, C++, Python, JavaScript, Bash, SQL
+**languages:** C, C++, Golang,Python, JavaScript, Bash, SQL
 
 **web:** Node.js, React, Express
 
